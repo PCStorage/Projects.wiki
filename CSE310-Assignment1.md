@@ -1,1 +1,0 @@
-This is a client-server based phone book that runs using the local IP. The phone book is a txt file with email, and a name.
